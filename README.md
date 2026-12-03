@@ -1,3 +1,14 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Daniel J. Cuesta, IBM Consulting EAI internship portfolio, Summer 2026" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://danielcuesta007.github.io/ibmportfolio/"><img src="https://img.shields.io/badge/Live%20site-View%20the%20portfolio-0f1a2e?style=for-the-badge" alt="Live site"></a>
+  <a href="https://askrx.github.io/AskRX/"><img src="https://img.shields.io/badge/Capstone-AskRX%20demo-3f5d78?style=for-the-badge" alt="AskRX demo"></a>
+  <img src="https://img.shields.io/badge/Summer-2026-8fa9d6?style=for-the-badge" alt="Summer 2026">
+  <a href="https://github.com/danielcuesta007"><img src="https://img.shields.io/badge/More-danielcuesta007-0f1a2e?style=for-the-badge&logo=github" alt="More from danielcuesta007"></a>
+</p>
+
 # Daniel J. Cuesta — IBM Consulting EAI Internship Portfolio
 
 A single-page portfolio summarizing my Summer 2026 IBM Consulting Early Associate Internship (EAI) — Source-to-Pay Transformation on an enterprise client account.
